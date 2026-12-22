@@ -9,7 +9,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://www.uno.edu.bo', // real site name
+  site: 'https://cbba.uno.edu.bo',
   integrations: [
     react(), 
     sitemap(

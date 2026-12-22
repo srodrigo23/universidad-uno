@@ -6,7 +6,6 @@ import InscripcionesModal from '../components/modals/InscripcionesModal';
 import ScrollToTopButton from '../components/shared/ScrollToTopButton';
 import '../styles/global.css';
 
-import Analytics from '@vercel/analytics/astro';
 import { careers } from '../data/careers';
 import type { Locale, Dictionary } from '../i18n/config';
 
@@ -136,7 +135,6 @@ const careerLinks = careers.map((career) => ({
     <!-- Datos estructurados JSON-LD que aporta cada página. -->
     <slot name='head' />
 
-    <Analytics />
   </head>
   <body>
     {

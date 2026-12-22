@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.uno.edu.bo/sitemap-index.xml
+Sitemap: https://cbba.uno.edu.bo/sitemap-index.xml
